@@ -1,4 +1,4 @@
-During the term of the agreement under which TBD-Minitwit has agreed to provide access to its services to a user, the covered service will have an expected uptime of at least 98%. Should TBD-Minitwit not be able to uphold a weekly uptime of at least 97.36% and the customer meets the requirements as defined in this SLA, the user within the supported regions will be eligible for a formal apology (under the rights of the user). This SLA states the user's sole and only means of remedy in the event that TBD-Minitwit should fail to uphold the promise henceforth.
+During the term of the agreement under which TBD-Minitwit has agreed to provide access to its services to a user, the covered service will have an expected uptime of at least 98%. Should TBD-Minitwit not be able to uphold a weekly uptime of at least 97% and the customer meets the requirements as defined in this SLA, the user within the supported regions will be eligible for a formal apology (under the rights of the user). This SLA states the user's sole and only means of remedy in the event that TBD-Minitwit should fail to uphold the promise henceforth.
 Terms that are undefined in this SLA should be considered "As-Is" or be defined during the agreement.
 
 ## Definitions
@@ -12,13 +12,16 @@ Supported regions include:
 - Denmark
 
 ### Rights of the User
-Should a server outage or otherwise loss of data occur, it falls upon the user themselves and only themselves. Regardless of wether or not the development team is responsible for the loss of data.
+Should a server outage or otherwise loss of data occur, it falls upon the user themselves and only themselves. Regardless of whether or not the development team is responsible for the loss of data.
 
 #### The Agreement
-The agreement refers to based on context: (a) The physical agreement between TBD-Minitwit and the user, (b) As the legal paper binding both parties to the same set of rules as described within this SLA.
+The agreement refers to: (a) The physical agreement between TBD-Minitwit and the user, (b) the legal paper binding both parties to the same set of rules as described within this SLA.
+
+### The developers
+The developers refers to the people developing TBD-Minitwit.
 
 ## Customer must request the apology
-In the event that TBD-Minitwit faisl to uphold thier end of the agreement, the user may send a mail to (Insert address here) With the enclosed information that would make a user eligible for a formal apology. Should the enclosed information be invalid information, TBD-minitwit retains the right to ignore said request with no warning.
+In the event that TBD-Minitwit fails to uphold their end of the agreement, the user may send a mail to (Insert address here) With the enclosed information that would make a user eligible for a formal apology. Should the enclosed information be invalid information, TBD-Minitwit retains the right to ignore said request.
 
 ## SLA exclusions
-The SLA does not apply to (a) features that are still in development, or experimental (Designated as test features by the development team) unless explecitily speceified upon the agreement (b) Errors: (i) Caused by Third party software or external interference (ii) Caused by factors outside of TBD-Minitwits reasonable control (iii) Caused by the users hardware or malfunctions outside of the virtual space.
+This SLA does not apply to (a) features that are still in development, or experimental (designated as test features by the development team) unless explicitly specified (b) Errors: (i) caused by third party software or external interference, (ii) caused by factors outside of the developers' reasonable control, (iii) caused by the user's hardware or malfunctions outside of the virtual space.
