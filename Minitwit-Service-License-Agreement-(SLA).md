@@ -1,9 +1,9 @@
-During the term of the agreement under which TBD-Minitwit has agreed to provide access to its services to a user, the covered service will have an expected uptime of at least 98%. Should TBD-Minitwit not be able to uphold a weekly uptime of at least 97% and the customer meets the requirements as defined in this SLA, the user within the supported regions will be eligible for a formal apology (under the rights of the user). This SLA states the user's sole and only means of remedy in the event that TBD-Minitwit should fail to uphold the promise henceforth.
+During the terms of the agreement under which TBD-Minitwit has agreed to provide access to its services to a user, the covered service will have an expected uptime of at least 98%. Should TBD-Minitwit not be able to uphold a weekly uptime of at least 97% and the customer meets the requirements as defined in this SLA, the user within the supported regions will be eligible for a formal apology (under the rights of the user). This SLA states the user's sole and only means of remedy in the event that TBD-Minitwit should fail to uphold the promise henceforth.
 Terms that are undefined in this SLA should be considered "As-Is" or be defined during the agreement.
 
 ## Definitions
 ### Weekly Uptime Percentage
-Is defined by the amount of hours per week. The low rate of weekly downtime regards maintenence perpetrated by the technicians who periodically may or may not update the application during the missing hours.
+Is defined by the amount of hours per week. The low rate of weekly downtime regards maintenance perpetrated by the technicians who periodically may or may not update the application during the missing hours.
 
 ### Regions
 Users are only eligible for an official apology provided they have taken primary residency and can prove
