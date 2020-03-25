@@ -20,6 +20,9 @@ The agreement refers to: (a) The physical agreement between TBD-Minitwit and the
 ### The developers
 The developers refers to the people developing TBD-Minitwit.
 
+### Reasonable Control
+Outside interferrence such as Third Party software not endorsed by the developers, hardware malfunctions not directly caused by TBD-Minitwits products or data loss perpetrated by unknown parties.
+
 ## Customer must request the apology
 In the event that TBD-Minitwit fails to uphold their end of the agreement, the user may send a mail to (Insert address here) With the enclosed information that would make a user eligible for a formal apology. Should the enclosed information be invalid information, TBD-Minitwit retains the right to ignore said request.
 
